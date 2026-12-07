@@ -1,0 +1,10 @@
+rootProject.name = 'microservices-btvn'
+
+include 'session02:bai01-order-service'
+include 'session02:bai02-product-dto'
+include 'session02:bai03-database-per-service:inventory-service'
+include 'session02:bai03-database-per-service:user-service'
+include 'session02:bai04-api-error-response'
+include 'session03:customer-service'
+include 'session03:order-service'
+include 'session03:product-service'
