@@ -1,0 +1,155 @@
+{
+  "info": {
+    "name": "Session 04 - Eureka Service Discovery",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Bai 1-2 - Eureka",
+      "item": [
+        {
+          "name": "Eureka registry",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8761/eureka/apps"
+          }
+        },
+        {
+          "name": "Eureka registry - product-service",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8761/eureka/apps/PRODUCT-SERVICE"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bai 3 - DiscoveryClient",
+      "item": [
+        {
+          "name": "Get product via DiscoveryClient",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8083/api/v1/orders/discovery/products/1"
+          }
+        },
+        {
+          "name": "Get product via DiscoveryClient - not found (404)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8083/api/v1/orders/discovery/products/999"
+          }
+        },
+        {
+          "name": "Get product via DiscoveryClient - product service down (503)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8083/api/v1/orders/discovery/products/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bai 4 - LoadBalanced",
+      "item": [
+        {
+          "name": "Create product",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8082/api/v1/products",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Laptop Dell XPS 13\",\n  \"price\": 25000000,\n  \"stockQuantity\": 100,\n  \"description\": \"Laptop cao cấp\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Create order (load balanced - send many times)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8083/api/v1/orders",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerId\": 1,\n  \"productId\": 1,\n  \"quantity\": 1\n}"
+            }
+          }
+        },
+        {
+          "name": "Create order - product not found (404)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "http://localhost:8083/api/v1/orders",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"customerId\": 1,\n  \"productId\": 999,\n  \"quantity\": 1\n}"
+            }
+          }
+        },
+        {
+          "name": "Get product directly - instance 8082",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:8082/api/v1/products/1"
+          }
+        },
+        {
+          "name": "Get product directly - instance 8084",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "http://localhost:8084/api/v1/products/1"
+          }
+        }
+      ]
+    }
+  ]
+}

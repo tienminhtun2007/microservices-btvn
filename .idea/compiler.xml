@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.mapstruct/mapstruct-processor/1.6.3/52e345c907fbf173b376586c7f8b131d53fa5867/mapstruct-processor-1.6.3.jar" />
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok-mapstruct-binding/0.2.0/2f1cf9ced7b720ba4996c942b816669e63f0fa4f/lombok-mapstruct-binding-0.2.0.jar" />
+        </processorPath>
+        <module name="microservices-btvn.session04.order-service.main" />
+        <module name="microservices-btvn.session03.order-service.main" />
+        <module name="microservices-btvn.session02.bai03-database-per-service.user-service.main" />
+        <module name="microservices-btvn.session02.bai01-order-service.main" />
+        <module name="microservices-btvn.session04.product-service.main" />
+        <module name="microservices-btvn.session02.bai03-database-per-service.inventory-service.main" />
+        <module name="microservices-btvn.session02.bai04-api-error-response.main" />
+        <module name="microservices-btvn.session03.customer-service.main" />
+        <module name="microservices-btvn.session02.bai02-product-dto.main" />
+        <module name="microservices-btvn.session03.product-service.main" />
+        <module name="microservices-btvn.session04.customer-service.main" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="microservices-btvn.session03.customer-service.test" />
+        <module name="microservices-btvn.session02.bai01-order-service.test" />
+        <module name="microservices-btvn.session03.product-service.test" />
+        <module name="microservices-btvn.session04.customer-service.test" />
+        <module name="microservices-btvn.session02.bai04-api-error-response.test" />
+        <module name="microservices-btvn.session04.order-service.test" />
+        <module name="microservices-btvn.session02.bai03-database-per-service.inventory-service.test" />
+        <module name="microservices-btvn.session03.order-service.test" />
+        <module name="microservices-btvn.session04.product-service.test" />
+        <module name="microservices-btvn.session02.bai02-product-dto.test" />
+        <module name="microservices-btvn.session02.bai03-database-per-service.user-service.test" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="microservices-btvn.session02.bai01-order-service" options="-parameters" />
+      <module name="microservices-btvn.session02.bai01-order-service.main" options="-parameters" />
+      <module name="microservices-btvn.session02.bai01-order-service.test" options="-parameters" />
+      <module name="microservices-btvn.session02.bai02-product-dto" options="-parameters" />
+      <module name="microservices-btvn.session02.bai02-product-dto.main" options="-parameters" />
+      <module name="microservices-btvn.session02.bai02-product-dto.test" options="-parameters" />
+      <module name="microservices-btvn.session02.bai03-database-per-service.inventory-service" options="-parameters" />
+      <module name="microservices-btvn.session02.bai03-database-per-service.inventory-service.main" options="-parameters" />
+      <module name="microservices-btvn.session02.bai03-database-per-service.inventory-service.test" options="-parameters" />
+      <module name="microservices-btvn.session02.bai03-database-per-service.user-service" options="-parameters" />
+      <module name="microservices-btvn.session02.bai03-database-per-service.user-service.main" options="-parameters" />
+      <module name="microservices-btvn.session02.bai03-database-per-service.user-service.test" options="-parameters" />
+      <module name="microservices-btvn.session02.bai04-api-error-response" options="-parameters" />
+      <module name="microservices-btvn.session02.bai04-api-error-response.main" options="-parameters" />
+      <module name="microservices-btvn.session02.bai04-api-error-response.test" options="-parameters" />
+      <module name="microservices-btvn.session03.customer-service" options="-parameters" />
+      <module name="microservices-btvn.session03.customer-service.main" options="-parameters" />
+      <module name="microservices-btvn.session03.customer-service.test" options="-parameters" />
+      <module name="microservices-btvn.session03.order-service" options="-parameters" />
+      <module name="microservices-btvn.session03.order-service.main" options="-parameters" />
+      <module name="microservices-btvn.session03.order-service.test" options="-parameters" />
+      <module name="microservices-btvn.session03.product-service" options="-parameters" />
+      <module name="microservices-btvn.session03.product-service.main" options="-parameters" />
+      <module name="microservices-btvn.session03.product-service.test" options="-parameters" />
+      <module name="microservices-btvn.session04.customer-service" options="-parameters" />
+      <module name="microservices-btvn.session04.customer-service.main" options="-parameters" />
+      <module name="microservices-btvn.session04.customer-service.test" options="-parameters" />
+      <module name="microservices-btvn.session04.discovery-server" options="-parameters" />
+      <module name="microservices-btvn.session04.discovery-server.main" options="-parameters" />
+      <module name="microservices-btvn.session04.discovery-server.test" options="-parameters" />
+      <module name="microservices-btvn.session04.order-service" options="-parameters" />
+      <module name="microservices-btvn.session04.order-service.main" options="-parameters" />
+      <module name="microservices-btvn.session04.order-service.test" options="-parameters" />
+      <module name="microservices-btvn.session04.product-service" options="-parameters" />
+      <module name="microservices-btvn.session04.product-service.main" options="-parameters" />
+      <module name="microservices-btvn.session04.product-service.test" options="-parameters" />
+    </option>
+  </component>
+</project>
