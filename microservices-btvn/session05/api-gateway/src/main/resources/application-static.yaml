@@ -1,0 +1,13 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: false
+          routes:
+            - id: customer-service-static
+              uri: http://localhost:8081
+              predicates:
+                - Path=/api/v1/customers/**
