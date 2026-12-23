@@ -1,0 +1,1 @@
+CREATE DATABASE medicine_inventory_db;

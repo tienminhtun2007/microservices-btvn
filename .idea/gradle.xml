@@ -25,6 +25,30 @@
             <option value="$PROJECT_DIR$/microservices-btvn/session04/discovery-server" />
             <option value="$PROJECT_DIR$/microservices-btvn/session04/order-service" />
             <option value="$PROJECT_DIR$/microservices-btvn/session04/product-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session05" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session05/api-gateway" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session06" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session06/appointment-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session06/doctor-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session06/medical-discovery-server" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session06/medical-gateway" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session06/patient-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session07" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session07/config-server" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session07/patient-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session08" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session08/appointment-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session08/discovery-server" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session08/doctor-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session08/patient-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session09" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session09/config-server" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session09/pharmacy-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session09/warehouse-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session10" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session10/inventory-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session10/notification-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session10/pharmacy-service" />
           </set>
         </option>
       </GradleProjectSettings>
