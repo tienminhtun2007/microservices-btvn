@@ -36,6 +36,9 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/session08/patient-service/microservices-btvn.session08.patient-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session08/patient-service/microservices-btvn.session08.patient-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/session09/pharmacy-service/microservices-btvn.session09.pharmacy-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session09/pharmacy-service/microservices-btvn.session09.pharmacy-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/session09/warehouse-service/microservices-btvn.session09.warehouse-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session09/warehouse-service/microservices-btvn.session09.warehouse-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session10/inventory-service/microservices-btvn.session10.inventory-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session10/inventory-service/microservices-btvn.session10.inventory-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session10/notification-service/microservices-btvn.session10.notification-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session10/notification-service/microservices-btvn.session10.notification-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session10/pharmacy-service/microservices-btvn.session10.pharmacy-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session10/pharmacy-service/microservices-btvn.session10.pharmacy-service.main.iml" />
     </modules>
   </component>
 </project>

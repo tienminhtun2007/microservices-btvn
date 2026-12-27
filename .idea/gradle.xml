@@ -49,6 +49,15 @@
             <option value="$PROJECT_DIR$/microservices-btvn/session10/inventory-service" />
             <option value="$PROJECT_DIR$/microservices-btvn/session10/notification-service" />
             <option value="$PROJECT_DIR$/microservices-btvn/session10/pharmacy-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session11" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session11/dashboard-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session11/medicine-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session12" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session12/email-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session12/inventory-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session12/order-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session12/product-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session12/promotion-service" />
           </set>
         </option>
       </GradleProjectSettings>

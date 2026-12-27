@@ -1,0 +1,14 @@
+services:
+  redis:
+    image: redis:7.4-alpine
+    container_name: redis-s11
+    ports:
+      - "6379:6379"
+
+  redisinsight:
+    image: redis/redisinsight:latest
+    container_name: redisinsight-s11
+    depends_on:
+      - redis
+    ports:
+      - "5540:5540"
