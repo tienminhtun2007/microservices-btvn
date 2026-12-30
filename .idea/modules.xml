@@ -39,6 +39,12 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/session10/inventory-service/microservices-btvn.session10.inventory-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session10/inventory-service/microservices-btvn.session10.inventory-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/session10/notification-service/microservices-btvn.session10.notification-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session10/notification-service/microservices-btvn.session10.notification-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/session10/pharmacy-service/microservices-btvn.session10.pharmacy-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session10/pharmacy-service/microservices-btvn.session10.pharmacy-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session11/dashboard-service/microservices-btvn.session11.dashboard-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session11/dashboard-service/microservices-btvn.session11.dashboard-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session11/medicine-service/microservices-btvn.session11.medicine-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session11/medicine-service/microservices-btvn.session11.medicine-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session12/inventory-service/microservices-btvn.session12.inventory-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session12/inventory-service/microservices-btvn.session12.inventory-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session12/product-service/microservices-btvn.session12.product-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session12/product-service/microservices-btvn.session12.product-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session13/identity-service/microservices-btvn.session13.identity-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session13/identity-service/microservices-btvn.session13.identity-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/session13/product-service/microservices-btvn.session13.product-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/session13/product-service/microservices-btvn.session13.product-service.main.iml" />
     </modules>
   </component>
 </project>

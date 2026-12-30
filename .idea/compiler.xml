@@ -34,51 +34,57 @@
         <processorPath useClasspath="false">
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.48/6858f13541bab505384f07053c5a7b539bbfd3e3/lombok-1.18.48.jar" />
         </processorPath>
-        <module name="microservices-btvn.session03.customer-service.test" />
         <module name="microservices-btvn.session12.inventory-service.test" />
-        <module name="microservices-btvn.session10.inventory-service.test" />
         <module name="microservices-btvn.session11.dashboard-service.test" />
         <module name="microservices-btvn.session06.medical-gateway.test" />
-        <module name="microservices-btvn.session12.promotion-service.main" />
         <module name="microservices-btvn.session08.appointment-service.test" />
-        <module name="microservices-btvn.session10.pharmacy-service.main" />
         <module name="microservices-btvn.session07.patient-service.test" />
-        <module name="microservices-btvn.session04.product-service.test" />
         <module name="microservices-btvn.session11.medicine-service.main" />
-        <module name="microservices-btvn.session12.order-service.test" />
-        <module name="microservices-btvn.session09.pharmacy-service.test" />
         <module name="microservices-btvn.session12.order-service.main" />
         <module name="microservices-btvn.session02.bai04-api-error-response.test" />
         <module name="microservices-btvn.session09.pharmacy-service.main" />
-        <module name="microservices-btvn.session12.email-service.test" />
-        <module name="microservices-btvn.session04.order-service.test" />
         <module name="microservices-btvn.session02.bai03-database-per-service.inventory-service.test" />
         <module name="microservices-btvn.session12.product-service.test" />
-        <module name="microservices-btvn.session09.warehouse-service.main" />
         <module name="microservices-btvn.session06.appointment-service.test" />
-        <module name="microservices-btvn.session10.notification-service.main" />
-        <module name="microservices-btvn.session02.bai02-product-dto.test" />
         <module name="microservices-btvn.session08.patient-service.test" />
         <module name="microservices-btvn.session03.product-service.test" />
         <module name="microservices-btvn.session10.pharmacy-service.test" />
         <module name="microservices-btvn.session03.order-service.test" />
-        <module name="microservices-btvn.session12.email-service.main" />
         <module name="microservices-btvn.session06.medical-gateway.main" />
         <module name="microservices-btvn.session12.promotion-service.test" />
-        <module name="microservices-btvn.session05.api-gateway.main" />
-        <module name="microservices-btvn.session06.patient-service.test" />
         <module name="microservices-btvn.session02.bai03-database-per-service.user-service.test" />
         <module name="microservices-btvn.session02.bai01-order-service.test" />
-        <module name="microservices-btvn.session11.dashboard-service.main" />
         <module name="microservices-btvn.session11.medicine-service.test" />
-        <module name="microservices-btvn.session10.inventory-service.main" />
         <module name="microservices-btvn.session04.customer-service.test" />
-        <module name="microservices-btvn.session08.doctor-service.test" />
         <module name="microservices-btvn.session05.api-gateway.test" />
         <module name="microservices-btvn.session12.inventory-service.main" />
-        <module name="microservices-btvn.session10.notification-service.test" />
         <module name="microservices-btvn.session06.doctor-service.test" />
         <module name="microservices-btvn.session12.product-service.main" />
+        <module name="microservices-btvn.session13.product-service.test" />
+        <module name="microservices-btvn.session03.customer-service.test" />
+        <module name="microservices-btvn.session10.inventory-service.test" />
+        <module name="microservices-btvn.session12.promotion-service.main" />
+        <module name="microservices-btvn.session13.gateway-service.test" />
+        <module name="microservices-btvn.session10.pharmacy-service.main" />
+        <module name="microservices-btvn.session04.product-service.test" />
+        <module name="microservices-btvn.session12.order-service.test" />
+        <module name="microservices-btvn.session09.pharmacy-service.test" />
+        <module name="microservices-btvn.session12.email-service.test" />
+        <module name="microservices-btvn.session04.order-service.test" />
+        <module name="microservices-btvn.session13.identity-service.test" />
+        <module name="microservices-btvn.session09.warehouse-service.main" />
+        <module name="microservices-btvn.session13.product-service.main" />
+        <module name="microservices-btvn.session10.notification-service.main" />
+        <module name="microservices-btvn.session02.bai02-product-dto.test" />
+        <module name="microservices-btvn.session13.gateway-service.main" />
+        <module name="microservices-btvn.session12.email-service.main" />
+        <module name="microservices-btvn.session13.identity-service.main" />
+        <module name="microservices-btvn.session05.api-gateway.main" />
+        <module name="microservices-btvn.session06.patient-service.test" />
+        <module name="microservices-btvn.session11.dashboard-service.main" />
+        <module name="microservices-btvn.session10.inventory-service.main" />
+        <module name="microservices-btvn.session08.doctor-service.test" />
+        <module name="microservices-btvn.session10.notification-service.test" />
       </profile>
     </annotationProcessing>
   </component>
@@ -195,6 +201,15 @@
       <module name="microservices-btvn.session12.promotion-service" options="-parameters" />
       <module name="microservices-btvn.session12.promotion-service.main" options="-parameters" />
       <module name="microservices-btvn.session12.promotion-service.test" options="-parameters" />
+      <module name="microservices-btvn.session13.gateway-service" options="-parameters" />
+      <module name="microservices-btvn.session13.gateway-service.main" options="-parameters" />
+      <module name="microservices-btvn.session13.gateway-service.test" options="-parameters" />
+      <module name="microservices-btvn.session13.identity-service" options="-parameters" />
+      <module name="microservices-btvn.session13.identity-service.main" options="-parameters" />
+      <module name="microservices-btvn.session13.identity-service.test" options="-parameters" />
+      <module name="microservices-btvn.session13.product-service" options="-parameters" />
+      <module name="microservices-btvn.session13.product-service.main" options="-parameters" />
+      <module name="microservices-btvn.session13.product-service.test" options="-parameters" />
     </option>
   </component>
 </project>

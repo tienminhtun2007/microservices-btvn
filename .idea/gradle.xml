@@ -58,6 +58,10 @@
             <option value="$PROJECT_DIR$/microservices-btvn/session12/order-service" />
             <option value="$PROJECT_DIR$/microservices-btvn/session12/product-service" />
             <option value="$PROJECT_DIR$/microservices-btvn/session12/promotion-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session13" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session13/gateway-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session13/identity-service" />
+            <option value="$PROJECT_DIR$/microservices-btvn/session13/product-service" />
           </set>
         </option>
       </GradleProjectSettings>
